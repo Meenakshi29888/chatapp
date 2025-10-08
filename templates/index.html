@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>Public Chat Room</h1>
+        </header>
+        <main>
+            <div id="messages"></div>
+        </main>
+        <form id="chatform">
+            <input id="user" placeholder="Your name"/>
+            <input id="text" placeholder="Type a message" autocomplete="off">
+            <button type="submit">send</button>
+        </form>
+    </div>
+
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js" ></script>
+    <script src="chat.js"></script>
+</body>
+</html>

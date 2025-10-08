@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial;
+}
+body {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    background: black;
+    color: darkgreen;
+    margin: 0;
+}
+#app {
+    width: 680px;
+    background: darkcyan;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 10px 30px darkcyan(2, 6, 23, 0.6);
+}
+header {
+    margin-bottom: 12px;
+}
+#messages {
+    height: 410px;
+    overflow: auto;
+    background: darkgrey;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+}
+.messages {
+    padding: 8px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    background: darkblue;
+}
+.message strong {
+    color: cadetblue;
+}
+.message .ts {
+    float: right;
+    color: cadetblue;
+    font-size: 12px;
+}
+form {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+form input[type="text"],
+form input[type="text"],
+form input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid darkcyan(255, 255, 255, 0.03);
+    background: beige;
+    color: white;
+}
+#user {
+    width: 150px;
+}
